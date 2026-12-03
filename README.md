@@ -6,9 +6,9 @@
 
 | 篇目 | 文件 | 职责 | 现行版本 |
 |---|---|---|---|
-| 第一篇 旋转阶梯 | articles/01-rotating-ladder.md | 信号如何流动，故障如何定位 | v1.1（勘注） |
-| 第二篇 逻辑指针 | articles/02-logic-pointer.md | 输出诚实标注与缺陷定位 | v2.0（重铸） |
-| 第三篇 开放航道 | articles/03-open-waterway.md | 知识探索与认知演进 | v2.0 |
+| 第一篇 旋转阶梯 | articles/01-rotating-ladder.md | 信号如何流动，故障如何定位 | v1.2（勘注） |
+| 第二篇 逻辑指针 | articles/02-logic-pointer.md | 输出诚实标注与缺陷定位 | v2.1（重铸） |
+| 第三篇 开放航道 | articles/03-open-waterway.md | 知识探索与认知演进 | v2.1 |
 
 ## 效力规则（版本继承）
 
